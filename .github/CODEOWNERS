@@ -1,0 +1,12 @@
+# Default owner for everything in the repository.
+*       @RajarshiChakraborty
+
+# Core configuration and security-critical folders
+/src/config/   @RajarshiChakraborty
+/src/core/     @RajarshiChakraborty
+
+# Infrastructure and DevOps configs
+/docker/       @RajarshiChakraborty
+Dockerfile     @RajarshiChakraborty
+docker-compose*.yml @RajarshiChakraborty
+.github/       @RajarshiChakraborty
