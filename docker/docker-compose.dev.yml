@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: builder # Use the builder stage which has all development dependencies
+    container_name: fastify_app_dev
+    command: ["bun", "run", "--hot", "src/server.ts"]
+    ports:
+      - "${PORT:-5000}:5000"
+    environment:
+      - PORT=5000
+      - NODE_ENV=development
+      - MONGO_URI=mongodb://root:password@mongodb:27017/backend?authSource=admin
+      - REDIS_URL=redis://redis:6379
+      - JWT_SECRET=development-secret-key-at-least-32-chars-long
+      - LOG_LEVEL=debug
+    volumes:
+      - .:/app
+      - /app/node_modules
+    restart: no
