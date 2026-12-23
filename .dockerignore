@@ -1,0 +1,15 @@
+.git
+.github
+node_modules
+dist
+coverage
+logs
+*.log
+.env.local
+.env.development
+.env.production
+.env.staging
+.env
+.prettiercache
+.eslintcache
+bun.lock
