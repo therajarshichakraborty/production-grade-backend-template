@@ -1,0 +1,65 @@
+# Dependencies
+node_modules
+.bun
+.pnp
+.pnp.js
+
+# Build output
+dist
+build
+coverage
+.nyc_output
+
+# Logs
+logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+.github
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-data
+
+# Package managers
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Bun
+bun.lockb
+
+# Generated files
+*.generated.*
+*.gen.*
+
+# Prisma
+prisma/migrations
+
+# Next.js (if shared template)
+.next
+out
+
+# Turbo
+.turbo
+
+# Cache
+.cache
+.eslintcache
+
+# Misc
+tmp
+temp
